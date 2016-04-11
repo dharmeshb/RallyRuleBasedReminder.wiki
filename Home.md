@@ -9,8 +9,7 @@ I created a rule based tool which can be used for any rally based project to man
 
 This is how rule file looks like.
 
-`
+<span>
 DEFECT_STATE == FixMade AND (RESOLUTION == BLANK OR RESOLUTION_DESCRIPTION == BLANK),Resolution should not be blank when state is fix made
 DEFECT_STATE == FixMade AND FIXED_IN_BUILD == BLANK,Found In Build should not be blank when state is fix made
-
-`
+</span>
