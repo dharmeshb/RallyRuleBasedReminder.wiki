@@ -13,3 +13,11 @@ This is how rule file looks like.
 DEFECT_STATE == FixMade AND (RESOLUTION == BLANK OR RESOLUTION_DESCRIPTION == BLANK),Resolution should not be blank when state is fix made
 DEFECT_STATE == FixMade AND FIXED_IN_BUILD == BLANK,Found In Build should not be blank when state is fix made
 </span>
+
+Output of this rally issues will be emailed to a group or individual emails as per your configuration.
+Please check sample rule file in project directory for more on it.
+
+Above is the primary problem i tried to fix with this project, however it can also consider many other elements. It can go over project, child projects and releases. 
+You can schedule it to run specific time of day for every working day. 
+It can consume different group set(rules by email group).
+
