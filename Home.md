@@ -2,10 +2,11 @@ Welcome to the RallyRuleBasedReminder wiki!
 
 I have created this tool for my RallyDev based agile project. 
 
-I have noticied that my team has spent considerable amout of time to figure out missing information in Rally defects. Either found in iteration was missing or release name was missing or testcase script was missing. 
-SQE team also had complaints that developer forgot put 'fixed in build' value or 'resolution description' for fixed defects.
+I have noticied that my team has spent considerable amout of time to figure out missing information in Rally defects. Either 'found in iteration' was missing or 'release' name was missing or 'testcase script' was missing. 
+SQE team also had complaints that developer forgot to put 'fixed in build' value or 'resolution description' for fixed defects.
 
-I created a rule based tool which can be used for any rally based project to manage all these which is kind of briging productivity down.
+I created a rule based tool which can be used for any rally based project to manage all these, tool can work with any set of rules you are following in your rally project. 
+It uses one of valid rally account and makes API call to fetch details. Further it processes those details to match with your rule, if there are issues it will send email to group for whatever issues are found.
 
 This is how rule file looks like.
 
